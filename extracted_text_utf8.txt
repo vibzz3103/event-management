@@ -1,0 +1,138 @@
+﻿--- DOCX CONTENT ---
+Error reading docx: 'charmap' codec can't encode character '\U0001f3af' in position 0: character maps to <undefined>
+--- PDF CONTENT ---
+Smart Event
+Management
+System
+Web Mini Project û Phase 1 by 
+Sathwik,Vaibhav, Indraneel
+Introduction to Event
+Management
+Understanding the need for automation
+Event management involves planning, organizing, and coordinating events. Manual
+processes can lead to inefficiencies and complications, highlighting the necessity for an
+automated, web-based system to streamline operations.
+
+Problem Statement
+Current Challenges in Event Coordination
+Manual event coordination leads to duplicate registrations, missing participant data,
+and a lack of centralized storage. These inefficiencies hinder effective communication
+and make tracking event data challenging.
+
+Project Objectives
+Key goals for the system
+Automating event creation
+streamlines the process,
+making it efficient and
+reducing the time spent on
+manual tasks.
+EVENT AUTOMATION
+Securely maintaining
+participant data protects
+sensitive information and
+ensures compliance with
+data privacy regulations
+and policies.
+DATA SECURITY
+Sending automated email
+confirmations enhances
+communication, keeping
+participants informed while
+reducing the administrative
+workload.
+COMMUNICATION
+EFFICIENCY
+Project Scope
+Defining the system's boundaries
+The Smart Event Management System is designed for colleges and organizations,
+supporting small to medium-scale events, and is accessible through any web browser for
+user convenience.
+
+Technology Stack Overview
+Essential components for the project
+The frontend is built using
+HTML, CSS, and Bootstrap
+to create a responsive and
+visually appealing user
+interface.
+FRONTEND
+TECHNOLOGIES Python with the Flask
+framework ensures a robust
+and scalable backend,
+facilitating smooth
+application logic and data
+handling.
+BACKEND FRAMEWORK
+MySQL is utilized for
+efficient database
+management, enabling
+effective storage and
+retrieval of event and
+participant information.
+DATABASE MANAGEMENT
+System Architecture
+
+System Modules
+Key components of the application
+The Event Display Module
+allows users to browse
+available events, ensuring
+easy access and
+engagement.
+EVENT DISPLAY
+This module facilitates user
+signup, streamlining
+participant registration
+for events while capturing
+necessary data.
+PARTICIPANT
+REGISTRATION The Email Notification
+Module sends instant
+confirmation emails,
+keeping participants
+informed and enhancing
+their experience.
+EMAIL NOTIFICATIONS
+Functional Requirements
+Key capabilities of the system
+The admin can log in,
+create, update, or delete
+events, and view participant
+lists easily.
+ADMIN FUNCTIONS
+Users can view events,
+register online, and receive
+confirmation emails to
+streamline their experience.
+USER FUNCTIONS
+The system ensures secure
+data storage, prevents
+duplicate entries, and
+maintains data integrity for
+reliable management.
+SYSTEM INTEGRITY
+Database Design
+This system includes essential tables for functionality
+KEY TABLES
+Admin controls access to critical data and operations
+ACCESS CONTROL
+Tables are interconnected ensuring data integrity and flow
+RELATIONSHIPS
+Advantages & Testing
+Benefits of the system
+The system significantly minimizes
+the manual effort required for event
+coordination, allowing staff to focus
+on more strategic tasks rather than
+managing spreadsheets and paper
+forms.
+REDUCED WORKLOAD
+With a centralized database, all
+participant data is securely stored,
+which enhances accessibility and
+ensures that information is up-to-
+date, reducing the chances of
+missing or incorrect data.
+CENTRALIZED MANAGEMENT
+Thank you!!
+
